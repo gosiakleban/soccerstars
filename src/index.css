@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800;900&family=Space+Grotesk:wght@400;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+}
+
+/* Custom comic/flat shadow utility classes for index.css to make Tailwind classes even nicer */
+.vibrant-shadow-emerald {
+  box-shadow: 0 8px 0 0 #d1fae5;
+}
+
+.vibrant-shadow-slate {
+  box-shadow: 0 8px 0 0 #f1f5f9;
+}
+
+.vibrant-shadow-slate-sm {
+  box-shadow: 0 4px 0 0 #f1f5f9;
+}
+
+.vibrant-shadow-blue {
+  box-shadow: 0 8px 0 0 #1e3a8a;
+}
+
+.vibrant-shadow-orange {
+  box-shadow: 0 6px 0 0 #c2410c;
+}
+
+.vibrant-shadow-button-indigo {
+  box-shadow: 0 6px 0 0 #312e81;
+}
+
+.vibrant-shadow-button-slate {
+  box-shadow: 0 4px 0 0 #1e293b;
+}
+
+.vibrant-shadow-yellow {
+  box-shadow: 0 4px 0 0 #b45309;
+}
+
+/* Custom scrollbar adjustments for premium touch feel */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
